@@ -74,13 +74,11 @@
 .detail strong { display: block; font-size: 1.7rem; line-height: 1.15; }
 .detail small { color: var(--muted); display: block; margin-top: .5rem; }
 
-/* stack */
 .stack { margin-top: 4rem; text-align: center; }
 .mono { color: #5c6b82; font-size: .85rem; }
 .tags { display: flex; flex-wrap: wrap; gap: .6rem; justify-content: center; margin-top: 1rem; }
 .tag { padding: .4rem .9rem; font-size: .8rem; border-radius: 999px; border: 1px solid rgba(167,139,250,.35); color: var(--violet); background: rgba(167,139,250,.08); }
 
-/* CTA */
 .cta { margin-top: 5rem; text-align: center; padding: 3rem 1.5rem; border-radius: 20px; border: 1px solid rgba(0,255,163,.2); background: radial-gradient(circle at 50% 0%, rgba(0,255,163,.1), transparent 70%); }
 .cta h2 { margin: 0 0 .6rem; font-size: clamp(1.8rem, 5vw, 2.6rem); letter-spacing: -.02em; }
 .cta p { color: var(--muted); margin: 0 0 1.8rem; }
